@@ -1,0 +1,28 @@
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Compiled class files
+*.class
+
+# Build directories
+/out/
+/build/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Jar or executable files
+*.jar
+
+# Generated docs and videos (optional if you’ll add manually)
+# /javadocs/
+# /video/
+
+# Backup or cache
+*.bak
